@@ -59,6 +59,7 @@ app.post("/article", async (req, res) => {
 app.get("/article", async (req, res) => {
     const articles = await Article.find();
     res.json(articles);
+    console.log(articles);
 })
 app.get("/article/:id", async (req, res) => {
     const article = await Article.findById(req.params.id);
